@@ -2,7 +2,7 @@
 $host = "localhost";
 $user = "root";
 $password = "";
-$database = "dbpraktikum6";
+$database = "perpus_mini";
 
 $conn = mysqli_connect($host, $user, $password, $database);
 

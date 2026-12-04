@@ -10,7 +10,8 @@ body {
     background-color: #f8fafc;
 }
 
-.header {
+/* 2. Header */
+.navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -19,10 +20,12 @@ body {
     border-bottom: 1px solid #e2e8f0;
 }
 
-.logo {
+.brand {
     margin: 0;
     font-size: 20px;
     color: #4f46e5;
+    font-weight: 700;
+    text-decoration: none;
 }
 
 .menu a {
@@ -103,7 +106,8 @@ body {
     cursor: pointer;
 }
 
-.footer {
+/* 5. Footer */
+.kaki {
     padding: 16px;
     text-align: center;
     font-size: 12px;
@@ -232,7 +236,7 @@ button:disabled:hover {
     background-color: #94a3b8;
     cursor: not-allowed;
 }
-
+/* 10. Judul halaman dan kotak pesan */
 .konten h1 {
     margin: 0 0 6px;
     font-size: 24px;
@@ -248,6 +252,7 @@ button:disabled:hover {
     white-space: nowrap;
 }
 
+/* 11. Jarak blok di dalam sidebar */
 .sidebar form + h2,
 .sidebar ul + h2 {
     margin-top: 26px;
@@ -257,6 +262,7 @@ button:disabled:hover {
     width: 100%;
 }
 
+/* 12. Jumlah hasil dan form di sidebar */
 .info-jumlah {
     max-width: 960px;
     margin: 16px auto 0;

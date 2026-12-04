@@ -10,13 +10,16 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="header">
-        <a class="logo" href="index.php"><?= NAMA_APLIKASI ?></a>
-        <nav class="menu">
-            <a href="index.php">Katalog</a>
-            <a href="index.php#tambah">Tambah Buku</a>
-        </nav>
-    </header>
+    <header class="navbar">
+    <a class="brand" href="index.php">
+        <?= NAMA_APLIKASI ?>
+    </a>
+
+    <nav class="menu">
+        <a href="index.php">Katalog</a>
+        <a href="index.php#tambah">Tambah Buku</a>
+    </nav>
+</header>
 
     <p class="ringkas info-jumlah">
         Menampilkan <?= count($hasil) ?> dari <?= count($buku) ?> judul.
